@@ -1806,9 +1806,9 @@ const mapNames=(S,fn)=>{const f=s=>L(s).map(n=>n==="OFF"?n:fn(n)).filter(Boolean
 function chk(S){const out=[],one=(d,lab)=>{const seen={};SH.forEach(([k,a])=>(d[k]||[]).forEach((c,j)=>L(c).forEach(n=>{(seen[n]=seen[n]||[]).push(a+" – "+P[j])})));Object.keys(seen).forEach(n=>{if(L(d.off).includes(n))out.push(`${lab}: «${n}» مسجّل في الدوام وفي OFF معاً`);if(seen[n].length>1)out.push(`${lab}: «${n}» مكرر (${seen[n].join(" + ")})`)})};
  S.tpl.forEach((w,c)=>w.forEach((d,i)=>one(d,`الدورة · أسبوع ${c+1} · ${DN[i][0]}`)));Object.entries(S.ov).forEach(([k,d])=>one(d,"استثناء "+k));return out}
 const nt=()=>{const a=chk(ED);if(!ED.rc)a.push("لا يوجد رمز استرداد للرقم السري — اضغط «تغيير الرقم السري» لإنشائه");return a.length?`<div class="warn"><b>🔔 تنبيهات (${a.length}) — تظهر لك فقط</b><ul>${a.map(x=>"<li>"+x+"</li>").join("")}</ul></div>`:'<div class="warn ok">✅ لا توجد تنبيهات على البيانات</div>'};
-const cellH=(d,k)=>`<div class="ac"><div class="cw">${L(gf(d,k)).map((n,j)=>`<span class="c2">${esc1(n)}<button type="button" data-rm="${k}|${j}" aria-label="حذف ${esc1(n)}">×</button></span>`).join("")}</div><select class="ai" data-add="${k}" aria-label="إضافة اسم"><option value="">+ اسم</option><option value="__new">✏️ اسم جديد…</option>${allNames(ED).filter(n=>!L(gf(d,k)).includes(n)).map(n=>`<option value="${esc1(n)}">${esc1(n)}${atN(d,n)}</option>`).join("")}</select></div>`;
+const cellH=(d,k)=>`<div class="ac"><div class="cw">${L(gf(d,k)).map((n,j)=>`<span class="c2">${esc1(n)}<button type="button" data-rm="${k}|${j}" aria-label="حذف ${esc1(n)}">×</button></span>`).join("")}</div><input class="ai" data-add="${k}" placeholder="+ اسم 🔍" autocomplete="off" role="combobox" aria-expanded="false" aria-label="ابحث أو اكتب اسم الحارس"></div>`;
 const atN=(d,n)=>{const r=[];SH.forEach(([k,a])=>(d[k]||[]).forEach((c,j)=>{if(L(c).includes(n))r.push(P[j]+" - "+a)}));XL.forEach(([k,l])=>{if(L(d.x[k]).includes(n))r.push(l)});if(L(d.off).includes(n))r.push("پشوو");return r.length?" ← "+esc1(r.join("، ")):""};
-const setN=(k,v)=>{const d=cd(true);stripN(d,v);const a=L(gf(d,k));a.push(v);sf(d,k,a.join(","));HPM=null;adm();const n=document.querySelector(`[data-add="${k}"]`);if(n)n.focus({preventScroll:true})};
+const setN=(k,v)=>{const d=cd(true);stripN(d,v);const a=L(gf(d,k));a.push(v);sf(d,k,a.join(","));HPM=null;adm();};
 
 /* ===== إضافة اسم وتعيينه على نقطة حراسة + تبديل الأسماء ===== */
 let NF={sh:"m",pt:"",sc:"d"};
@@ -1975,7 +1975,7 @@ $("out").addEventListener("change",e=>{if(!ED)return;const t=e.target;
   if(ED.pts.some((x,q)=>q!==j&&x[0]===v)){adm();$("amsg").textContent="ئەڤ خالە یا هەی";return}
   ED.pts[j][0]=v}
  syncP(ED.pts);PO=true;adm();$("amsg").textContent="✔ خال هاتە گوهۆڕین — پاشکەفت (حفظ) بکە بۆ جێگیرکرنێ";return}
-  if(t.dataset.nf){NF[t.dataset.nf]=t.value;if(t.dataset.nf==="sc")document.querySelectorAll('select[data-nf="sc"]').forEach(x=>{x.value=t.value})}else if(t.dataset.add){const v=t.value.trim(),k=t.dataset.add;if(!v)return;if(v==="__new"){t.value="";ask("اسم جديد","اكتب اسم الحارس",{text:1,check:async x=>x.includes(",")?"لا تستخدم الفاصلة في الاسم":""}).then(x=>{if(x)setN(k,x)})}else setN(k,v)}
+  if(t.dataset.nf){NF[t.dataset.nf]=t.value;if(t.dataset.nf==="sc")document.querySelectorAll('select[data-nf="sc"]').forEach(x=>{x.value=t.value})}else if(t.dataset.add){}
  else if(t.id==="a-start"){if(t.value){const dt=pD(t.value);dt.setDate(dt.getDate()-(dt.getDay()+1)%7);ED.cycle.start=iso(dt)}adm()}
  else if(t.id==="a-date"){if(t.value){AX=t.value;adm()}}
  else if(t.id==="a-file"&&t.files[0])imp(t.files[0])});

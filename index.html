@@ -1276,8 +1276,31 @@ input[type=search]{-webkit-appearance:none;appearance:none}
 #menu .wpmi{display:inline-flex;vertical-align:middle;color:#a07d10;margin-inline-end:4px}#menu .wpmi .wpsvg{width:34px;height:14px}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) #menu .wpmi{color:#e0b93c}}:root[data-theme="dark"] #menu .wpmi{color:#e0b93c}
 </style>
 <style>@media (max-width:560px){#weeks{gap:4px!important}#weeks .wl{display:none}#weeks .wp{flex:1 1 0!important;min-width:30px!important;padding-inline:0!important}}</style>
+<style>
+/* ===== قفلا جەدوەلێ ===== */
+#slock{position:fixed;inset:0;z-index:55;display:grid;place-items:center;padding:20px;background:#fff;overflow:hidden}#slock .slf{position:absolute;inset:0;width:100%;height:100%;display:block}#slock .slv{position:absolute;inset:0;background:rgba(8,12,28,.28)}
+#slock[hidden]{display:none}
+#slock .sl{position:relative;z-index:1;width:min(420px,94vw);max-height:92vh;overflow:auto;background:var(--card);background:color-mix(in srgb,var(--card) 90%,transparent);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:var(--ink);border:1px solid var(--line);border-radius:22px;padding:26px 22px 20px;text-align:center;box-shadow:0 18px 60px rgba(0,0,0,.4);animation:slIn .5s both}
+#slock .sli{display:inline-grid;place-items:center;width:92px;height:92px;border-radius:50%;font-size:46px;background:linear-gradient(135deg,#1f4fd8,#7a3fd0);box-shadow:0 8px 24px rgba(80,60,200,.4);cursor:pointer;border:0;color:#fff}
+#slock .sli.shake{animation:slShake .45s}
+#slock h2{margin:14px 0 8px;font-size:20px;border:0;padding:0}
+#slock p{margin:0 0 10px;font-size:16px;line-height:1.9;font-weight:600}
+#slock .slr{margin-top:6px;color:var(--pri);font-weight:800}
+#slock .sla{margin-top:14px;padding:6px 14px;font-size:12px;opacity:.7}
+@keyframes slIn{from{opacity:0;transform:translateY(18px) scale(.96)}}
+@keyframes slShake{20%{transform:rotate(-12deg)}40%{transform:rotate(10deg)}60%{transform:rotate(-7deg)}80%{transform:rotate(4deg)}}
+@media print{#slock{display:none!important}}
+</style>
+<style>
+/* ===== پشتەکیا ئالایا کوردستانێ ===== */
+#flagbg{position:fixed;inset:0;z-index:-1;pointer-events:none;background:#fff}
+#flagbg svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#flagbg::after{content:"";position:absolute;inset:0;background:var(--bg);background:color-mix(in srgb,var(--bg) 68%,transparent)}
+@media print{#flagbg{display:none!important}}
+</style>
 </head>
 <body>
+<div id="flagbg" aria-hidden="true"><svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="67" fill="#ED1C24"/><rect y="66.5" width="300" height="67" fill="#fff"/><rect y="133" width="300" height="67" fill="#278E43"/><polygon points="150.0,64.0 153.6,76.3 160.6,65.6 160.4,78.4 170.3,70.3 166.3,82.4 178.1,77.6 170.8,88.0 183.5,86.8 173.4,94.7 185.9,97.3 173.9,101.8 185.1,108.0 172.3,108.8 181.2,118.0 168.8,115.0 174.5,126.4 163.5,119.8 165.6,132.4 157.1,122.9 155.4,135.6 150.0,124.0 144.6,135.6 142.9,122.9 134.4,132.4 136.5,119.8 125.5,126.4 131.2,115.0 118.8,118.0 127.7,108.8 114.9,108.0 126.1,101.8 114.1,97.3 126.6,94.7 116.5,86.8 129.2,88.0 121.9,77.6 133.7,82.4 129.7,70.3 139.6,78.4 139.4,65.6 146.4,76.3" fill="#FEBD11"/><circle cx="150" cy="100" r="21" fill="#FEBD11"/></svg></div>
 <div id="intro" role="dialog" aria-label="مقدمة"><div class="wf" role="img" aria-label="علم كردستان"><i style="background-position:-0.00px 0;animation-delay:-0.00s"></i><i style="background-position:-7.00px 0;animation-delay:-0.07s"></i><i style="background-position:-14.00px 0;animation-delay:-0.14s"></i><i style="background-position:-21.00px 0;animation-delay:-0.21s"></i><i style="background-position:-28.00px 0;animation-delay:-0.28s"></i><i style="background-position:-35.00px 0;animation-delay:-0.35s"></i><i style="background-position:-42.00px 0;animation-delay:-0.42s"></i><i style="background-position:-49.00px 0;animation-delay:-0.49s"></i><i style="background-position:-56.00px 0;animation-delay:-0.56s"></i><i style="background-position:-63.00px 0;animation-delay:-0.63s"></i><i style="background-position:-70.00px 0;animation-delay:-0.70s"></i><i style="background-position:-77.00px 0;animation-delay:-0.77s"></i><i style="background-position:-84.00px 0;animation-delay:-0.84s"></i><i style="background-position:-91.00px 0;animation-delay:-0.91s"></i><i style="background-position:-98.00px 0;animation-delay:-0.98s"></i><i style="background-position:-105.00px 0;animation-delay:-1.05s"></i><i style="background-position:-112.00px 0;animation-delay:-1.12s"></i><i style="background-position:-119.00px 0;animation-delay:-1.19s"></i><i style="background-position:-126.00px 0;animation-delay:-1.26s"></i><i style="background-position:-133.00px 0;animation-delay:-1.33s"></i><i style="background-position:-140.00px 0;animation-delay:-1.40s"></i><i style="background-position:-147.00px 0;animation-delay:-1.47s"></i><i style="background-position:-154.00px 0;animation-delay:-1.54s"></i><i style="background-position:-161.00px 0;animation-delay:-1.61s"></i><i style="background-position:-168.00px 0;animation-delay:-1.68s"></i><i style="background-position:-175.00px 0;animation-delay:-1.75s"></i><i style="background-position:-182.00px 0;animation-delay:-1.82s"></i><i style="background-position:-189.00px 0;animation-delay:-1.89s"></i><i style="background-position:-196.00px 0;animation-delay:-1.96s"></i><i style="background-position:-203.00px 0;animation-delay:-2.03s"></i><i style="background-position:-210.00px 0;animation-delay:-2.10s"></i><i style="background-position:-217.00px 0;animation-delay:-2.17s"></i><i style="background-position:-224.00px 0;animation-delay:-2.24s"></i><i style="background-position:-231.00px 0;animation-delay:-2.31s"></i><i style="background-position:-238.00px 0;animation-delay:-2.38s"></i><i style="background-position:-245.00px 0;animation-delay:-2.45s"></i></div><h2>بناڤێ خودێ یێ مەزن و دلۆڤان</h2><div class="by">سەرپەرشت: <b>لزگین حسين</b></div><div class="ld"><i></i></div><button id="skip" type="button">تخطي · دەرباس بوون</button></div>
 <div id="lock" hidden="" role="dialog" aria-modal="true" aria-labelledby="lt"><div class="lb"><h2 id="lt"></h2><p class="hint" id="lh"></p><input id="l1" type="password" inputmode="numeric" maxlength="8" autocomplete="off" aria-label="الرقم السري"><input id="l2" type="password" inputmode="numeric" maxlength="8" autocomplete="off" aria-label="تأكيد الرقم السري" hidden=""><p id="lc" class="rc" hidden=""></p><p id="lm" class="hint" style="color:var(--of)" role="alert"></p><button class="btn" id="lf" type="button" hidden="">نسيت الرقم السري؟</button><div class="arow end"><button class="btn" id="lno" type="button">إلغاء</button><button class="btn pri" id="lok" type="button">تأكيد</button></div></div></div>
 <div id="toast" role="status" hidden=""></div>
@@ -1412,7 +1435,7 @@ let AC,SND=ST.get("snd")!=="0";
 function snd(t){if(!SND)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==="suspended")AC.resume();
 if(!snd.m){const m=AC.createGain(),lp=AC.createBiquadFilter(),dl=AC.createDelay(),fb=AC.createGain(),wt=AC.createGain();m.gain.value=.55;lp.type="lowpass";lp.frequency.value=5200;dl.delayTime.value=.11;fb.gain.value=.28;wt.gain.value=.3;m.connect(lp);lp.connect(AC.destination);lp.connect(dl);dl.connect(fb);fb.connect(dl);dl.connect(wt);wt.connect(AC.destination);snd.m=m}
 const n=AC.currentTime,
-Q={tap:[[1175,0,.2]],tog:[[784,0,.28],[1047,.08,.34]],day:[[659,0,.3],[988,.07,.4]],week:[[523,0,.28],[784,.07,.36]],open:[[523,0,.26],[784,.06,.28],[1047,.12,.38]],close:[[1047,0,.24],[784,.06,.26],[523,.12,.34]],ok:[[523,0,.3],[659,.08,.3],[784,.16,.32],[1047,.25,.5]],err:[[330,0,.3,"triangle"],[262,.11,.4,"triangle"]]}[t]||[[1175,0,.2]];
+Q={tap:[[1175,0,.2]],tog:[[784,0,.28],[1047,.08,.34]],day:[[659,0,.3],[988,.07,.4]],week:[[523,0,.28],[784,.07,.36]],open:[[523,0,.26],[784,.06,.28],[1047,.12,.38]],close:[[1047,0,.24],[784,.06,.26],[523,.12,.34]],ok:[[523,0,.3],[659,.08,.3],[784,.16,.32],[1047,.25,.5]],err:[[330,0,.3,"triangle"],[262,.11,.4,"triangle"]],lock:[[185,0,.16,"triangle"],[1480,.04,.07,"square"],[92,.13,.34,"triangle"],[2217,.2,.06,"square"]]}[t]||[[1175,0,.2]];
 Q.forEach(([f,d,L,ty])=>{const s=n+d,g=AC.createGain();g.gain.setValueAtTime(0,s);g.gain.linearRampToValueAtTime(.32,s+.008);g.gain.exponentialRampToValueAtTime(.0001,s+L);g.connect(snd.m);
 [[1,1,ty||"sine"],[2,.22,"sine"],[3.01,.07,"sine"]].forEach(([r,a,w])=>{const o=AC.createOscillator(),h=AC.createGain();o.type=w;o.frequency.value=f*r;h.gain.value=a;o.connect(h);h.connect(g);o.start(s);o.stop(s+L+.05)})})}catch(e){}}
 const NONEL="ئەڤرو نینە · لا يوجد اليوم",nb=n=>n===NONEL?`<span class="nm" style="opacity:.7;font-weight:700">${n}</span>`:`<button class="nm" data-n="${esc1(n)}" type="button">${esc1(n)}</button>`;
@@ -2076,4 +2099,18 @@ document.addEventListener("click",e=>{if(!e.target.closest("#dmb"))return;snd("o
  const C=["#ddd5ff","#ffd6e6","#ffe4c4","#cdeedc","#cbeaf7","#f6ddf5"],N=["خورست عبدالعزيز","كوڤان علی","مردان حسن","صالح","هژار ئەنوەر","شێروان محمود"];
  const o=dlg(`<div class="dm" dir="rtl"><b></b><b></b><b></b><h2>🏬 کارمەدێت دهوک مول</h2><ol>${N.map((n,i)=>`<li style="--i:${i};--c:${C[i]}"><em>${i+1}</em><span>${n}</span></li>`).join("")}</ol><button type="button" class="dmx">داخستن</button></div>`);
  o.querySelector(".dmx").onclick=()=>{snd("close");o.remove()}});
+
+/* ===== قفلا جەدوەلێ (SCHED_LOCKED=false بۆ ڤەکرنێ) ===== */
+const SCHED_LOCKED=true;
+(function(){if(!SCHED_LOCKED)return;
+ const wrap=document.querySelector(".wrap"),o=document.createElement("div");
+ o.id="slock";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-labelledby","slt");
+ o.innerHTML='<svg class="slf" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="67" fill="#ED1C24"/><rect y="66.5" width="300" height="67" fill="#fff"/><rect y="133" width="300" height="67" fill="#278E43"/><polygon points="150.0,64.0 153.6,76.3 160.6,65.6 160.4,78.4 170.3,70.3 166.3,82.4 178.1,77.6 170.8,88.0 183.5,86.8 173.4,94.7 185.9,97.3 173.9,101.8 185.1,108.0 172.3,108.8 181.2,118.0 168.8,115.0 174.5,126.4 163.5,119.8 165.6,132.4 157.1,122.9 155.4,135.6 150.0,124.0 144.6,135.6 142.9,122.9 134.4,132.4 136.5,119.8 125.5,126.4 131.2,115.0 118.8,118.0 127.7,108.8 114.9,108.0 126.1,101.8 114.1,97.3 126.6,94.7 116.5,86.8 129.2,88.0 121.9,77.6 133.7,82.4 129.7,70.3 139.6,78.4 139.4,65.6 146.4,76.3" fill="#FEBD11"/><circle cx="150" cy="100" r="21" fill="#FEBD11"/></svg><div class="slv"></div><div class="sl" dir="rtl"><button type="button" class="sli" id="sli" aria-label="قفل">🔒</button><h2 id="slt">🔒 جەدوەل یێ قفلکریە</h2><p>ڕێزو سلاڤ جەدوەلێ مە بو ڤێ بهێن ڤەدانێ دێ ل گروپێ هێتە، ئەگەر تشتەکێ جديد هەبێت دێ هێنە ئاگەهدار کرن.</p><p class="slr">ڕێزو احترام بو هنگوو</p><button type="button" class="btn sla" id="sla">🔑 سەرپەرشتی</button></div>';
+ document.body.appendChild(o);if(wrap)wrap.inert=true;
+ const ic=o.querySelector("#sli"),clack=()=>{snd("lock");ic.classList.remove("shake");void ic.offsetWidth;ic.classList.add("shake")};
+ const open=()=>{o.remove();if(wrap)wrap.inert=false};
+ ic.onclick=clack;o.addEventListener("pointerdown",e=>{if(!e.target.closest("#sla"))clack()});
+ setTimeout(clack,700);
+ o.querySelector("#sla").onclick=async()=>{const a=$("adm");if(a&&a.onclick){await a.onclick();if(ED){snd("ok");open()}}};
+})();
 </script></body></html>

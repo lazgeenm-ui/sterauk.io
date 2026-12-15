@@ -1278,30 +1278,6 @@ input[type=search]{-webkit-appearance:none;appearance:none}
 <style>@media (max-width:560px){#weeks{gap:4px!important}#weeks .wl{display:none}#weeks .wp{flex:1 1 0!important;min-width:30px!important;padding-inline:0!important}}</style>
 </head>
 <body>
-<!-- ===== قفل الشاشة: غيّر LOCK_ON إلى false لفتح البرنامج ===== -->
-<div id="scrlock" role="alertdialog" aria-modal="true" aria-label="قفل" hidden>
-<div class="sl-box"><div class="sl-ic">🔒</div>
-<p class="sl-msg" id="sl-msg"></p></div></div>
-<style>
-#scrlock{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;padding:24px;background:linear-gradient(160deg,#0b1736,#1f3a5f);color:#fff;text-align:center;direction:rtl}
-#scrlock[hidden]{display:none}
-#scrlock .sl-box{max-width:520px}
-#scrlock .sl-ic{font-size:64px;margin-bottom:14px}
-#scrlock .sl-msg{font-size:22px;line-height:1.9;font-weight:800;margin:0}
-</style>
-<script>
-(function(){
-var LOCK_ON=true; /* true = مقفل | false = مفتوح */
-var LOCK_MSG="📢 ڕێزو سلاڤ، جەدوەل ل گروپی هاتیە خار";
-if(!LOCK_ON)return;
-var el=document.getElementById("scrlock");
-document.getElementById("sl-msg").textContent=LOCK_MSG;
-el.hidden=false;
-document.documentElement.style.overflow="hidden";
-document.body&&(document.body.style.overflow="hidden");
-})();
-</script>
-
 <div id="intro" role="dialog" aria-label="مقدمة"><div class="wf" role="img" aria-label="علم كردستان"><i style="background-position:-0.00px 0;animation-delay:-0.00s"></i><i style="background-position:-7.00px 0;animation-delay:-0.07s"></i><i style="background-position:-14.00px 0;animation-delay:-0.14s"></i><i style="background-position:-21.00px 0;animation-delay:-0.21s"></i><i style="background-position:-28.00px 0;animation-delay:-0.28s"></i><i style="background-position:-35.00px 0;animation-delay:-0.35s"></i><i style="background-position:-42.00px 0;animation-delay:-0.42s"></i><i style="background-position:-49.00px 0;animation-delay:-0.49s"></i><i style="background-position:-56.00px 0;animation-delay:-0.56s"></i><i style="background-position:-63.00px 0;animation-delay:-0.63s"></i><i style="background-position:-70.00px 0;animation-delay:-0.70s"></i><i style="background-position:-77.00px 0;animation-delay:-0.77s"></i><i style="background-position:-84.00px 0;animation-delay:-0.84s"></i><i style="background-position:-91.00px 0;animation-delay:-0.91s"></i><i style="background-position:-98.00px 0;animation-delay:-0.98s"></i><i style="background-position:-105.00px 0;animation-delay:-1.05s"></i><i style="background-position:-112.00px 0;animation-delay:-1.12s"></i><i style="background-position:-119.00px 0;animation-delay:-1.19s"></i><i style="background-position:-126.00px 0;animation-delay:-1.26s"></i><i style="background-position:-133.00px 0;animation-delay:-1.33s"></i><i style="background-position:-140.00px 0;animation-delay:-1.40s"></i><i style="background-position:-147.00px 0;animation-delay:-1.47s"></i><i style="background-position:-154.00px 0;animation-delay:-1.54s"></i><i style="background-position:-161.00px 0;animation-delay:-1.61s"></i><i style="background-position:-168.00px 0;animation-delay:-1.68s"></i><i style="background-position:-175.00px 0;animation-delay:-1.75s"></i><i style="background-position:-182.00px 0;animation-delay:-1.82s"></i><i style="background-position:-189.00px 0;animation-delay:-1.89s"></i><i style="background-position:-196.00px 0;animation-delay:-1.96s"></i><i style="background-position:-203.00px 0;animation-delay:-2.03s"></i><i style="background-position:-210.00px 0;animation-delay:-2.10s"></i><i style="background-position:-217.00px 0;animation-delay:-2.17s"></i><i style="background-position:-224.00px 0;animation-delay:-2.24s"></i><i style="background-position:-231.00px 0;animation-delay:-2.31s"></i><i style="background-position:-238.00px 0;animation-delay:-2.38s"></i><i style="background-position:-245.00px 0;animation-delay:-2.45s"></i></div><h2>بناڤێ خودێ یێ مەزن و دلۆڤان</h2><div class="by">سەرپەرشت: <b>لزگین حسين</b></div><div class="ld"><i></i></div><button id="skip" type="button">تخطي · دەرباس بوون</button></div>
 <div id="lock" hidden="" role="dialog" aria-modal="true" aria-labelledby="lt"><div class="lb"><h2 id="lt"></h2><p class="hint" id="lh"></p><input id="l1" type="password" inputmode="numeric" maxlength="8" autocomplete="off" aria-label="الرقم السري"><input id="l2" type="password" inputmode="numeric" maxlength="8" autocomplete="off" aria-label="تأكيد الرقم السري" hidden=""><p id="lc" class="rc" hidden=""></p><p id="lm" class="hint" style="color:var(--of)" role="alert"></p><button class="btn" id="lf" type="button" hidden="">نسيت الرقم السري؟</button><div class="arow end"><button class="btn" id="lno" type="button">إلغاء</button><button class="btn pri" id="lok" type="button">تأكيد</button></div></div></div>
 <div id="toast" role="status" hidden=""></div>
